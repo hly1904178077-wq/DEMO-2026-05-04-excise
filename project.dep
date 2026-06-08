@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <fileVersion>4</fileVersion>
+    <fileChecksum>852884977</fileChecksum>
+    <configuration>
+        <name>Debug</name>
+        <outputs>
+            <file>$PROJ_DIR$\Hardware\usart.c</file>
+            <file>$PROJ_DIR$\inc\core_cm4_simd.h</file>
+            <file>$PROJ_DIR$\inc\core_cmFunc.h</file>
+            <file>$PROJ_DIR$\Hardware\pwm.c</file>
+            <file>$PROJ_DIR$\Hardware\timer.c</file>
+            <file>$PROJ_DIR$\inc\core_cm4.h</file>
+            <file>$PROJ_DIR$\Hardware\ad7606.c</file>
+            <file>$PROJ_DIR$\Hardware\spi.c</file>
+            <file>$PROJ_DIR$\Hardware\gpio.c</file>
+            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
+            <file>$PROJ_DIR$\Debug\Exe\project.out</file>
+            <file>$PROJ_DIR$\Hardware\gpio.h</file>
+            <file>$PROJ_DIR$\Hardware\pwm.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Normal.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_iwdg.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_i2c.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_gpio.h</file>
+            <file>$TOOLKIT_DIR$\config\linker\ST\stm32f407xG.icf</file>
+            <file>$PROJ_DIR$\Debug\Obj\misc.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\main.o</file>
+            <file>$TOOLKIT_DIR$\lib\m7M_tls.a</file>
+            <file>$PROJ_DIR$\user\main.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_can.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\spi.o</file>
+            <file>$PROJ_DIR$\Hardware\timer.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_wwdg.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_rcc.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_gpio.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\pwm.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_spi.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_flash.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_gpio.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_usart.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\usart.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\gpio.o</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_adc.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\timer.pbi</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_spi.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\usart.pbi</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_hash.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\system_stm32f4xx.o</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_cryp.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dma.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_tim.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_usart.o</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_crc.h</file>
+            <file>$TOOLKIT_DIR$\lib\rt7M_tl.a</file>
+            <file>$PROJ_DIR$\Hardware\spi.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_exti.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dac.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\ad7606.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\spi.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\ad7606.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\system_stm32f4xx.pbi</file>
+            <file>$PROJ_DIR$\inc\stm32f4xx_conf.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_sdio.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_rng.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_pwr.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dcmi.h</file>
+            <file>$PROJ_DIR$\Hardware\ad7606.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_rcc.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\timer.o</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dbgmcu.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_rtc.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\sys.pbi</file>
+            <file>$PROJ_DIR$\Debug\Obj\project.pbd</file>
+            <file>$PROJ_DIR$\Debug\Obj\gpio.pbi</file>
+            <file>$PROJ_DIR$\Hardware\usart.h</file>
+            <file>$TOOLKIT_DIR$\lib\dl7M_tln.a</file>
+            <file>$PROJ_DIR$\Debug\Obj\sys.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
+            <file>$PROJ_DIR$\inc\core_cmInstr.h</file>
+            <file>$PROJ_DIR$\inc\stm32f4xx.h</file>
+            <file>$PROJ_DIR$\user\main.c</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_spi.c</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_rcc.h</file>
+            <file>$PROJ_DIR$\user\sys.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_tim.c</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_usart.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\startup_stm32f4xx.o</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_gpio.c</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_fsmc.h</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_tim.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\pwm.o</file>
+            <file>$PROJ_DIR$\Debug\Obj\misc.o</file>
+            <file>$PROJ_DIR$\user\system_stm32f4xx.c</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_syscfg.h</file>
+            <file>$PROJ_DIR$\inc\system_stm32f4xx.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_usart.c</file>
+            <file>$TOOLKIT_DIR$\inc\c\cmsis_iar.h</file>
+            <file>$PROJ_DIR$\startup\startup_stm32f4xx.s</file>
+            <file>$PROJ_DIR$\Debug\Obj\stm32f4xx_spi.pbi</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\misc.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_tim.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_rcc.c</file>
+            <file>$PROJ_DIR$\user\sys.c</file>
+            <file>$PROJ_DIR$\Debug\Obj\main.pbi</file>
+            <file>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\misc.c</file>
+        </outputs>
+        <file>
+            <name>$PROJ_DIR$\Hardware\usart.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 35</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 40</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25 96 11 80 21 71</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76 2 74 41 71 63 93 30 43 58 21 5 44 60 82 11 80 91 53 22 66 31 15 59 90 96 57 75 1 98 13 33 37 47 51 61 50 85 16 14 79 67 39 97 25</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Hardware\pwm.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 87</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 28</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 12 80 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25 96 71</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 80 75 76 5 98 85 47 67 63 33 61 14 97 71 91 57 1 13 93 37 51 50 16 79 39 25 12 2 74 53 30 22 43 66 44 31 41 15 60 59 58 90 82 96</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Hardware\timer.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 65</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 38</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25 96 24 21 62 80</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 74 5 60 76 93 44 82 21 63 2 30 43 41 58 80 24 62 91 53 22 66 31 15 59 90 96 57 75 1 98 13 33 37 47 51 61 50 85 16 14 79 67 39 97 25</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Hardware\ad7606.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 52</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 55</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 62 63 98 74 53 13 33 80 76 5 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25 96 49</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76 96 74 31 63 22 59 53 91 66 15 90 49 80 98 13 33 5 2 93 30 43 44 41 60 58 82 62 57 75 1 37 47 51 61 50 85 16 14 79 67 39 97 25</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Hardware\spi.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 23</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 54</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 49 80 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25 96</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 93 82 91 44 76 74 60 2 30 43 41 58 80 5 63 53 22 66 31 15 59 90 96 49 57 75 1 98 13 33 37 47 51 61 50 85 16 14 79 67 39 97 25</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Hardware\gpio.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 36</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 70</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25 96 11 80 21</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76 25 5 50 37 79 21 63 57 1 13 93 51 16 39 11 80 91 75 98 33 47 61 85 14 67 97 2 74 53 30 22 43 66 44 31 41 15 60 59 58 90 82 96</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>[ROOT_NODE]</name>
+            <outputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 10</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Debug\Exe\project.out</name>
+            <inputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 17 52 36 19 88 87 23 83 32 64 29 86 46 73 42 65 35 9 48 20 72</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\user\main.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 19</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 101</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 21 63 98 74 53 13 33 76 5 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25 96 80 24 11 71 12 62 49</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76 63 62 5 85 24 74 75 47 67 71 53 61 14 97 21 80 11 12 49 98 13 33 91 57 1 93 37 51 50 16 79 39 25 2 30 22 43 66 44 31 41 15 60 59 58 90 82 96</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_spi.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 29</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 95</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 39 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 90 97 82 25 96</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 39 76 93 57 13 51 63 1 16 5 37 50 79 25 91 75 98 33 47 61 85 14 67 97 2 74 53 30 22 43 66 44 31 41 15 60 59 58 90 82 96</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_tim.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 86</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 45</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 97 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 82 25 96</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76 22 91 59 63 53 31 96 66 15 90 79 5 2 74 93 30 43 44 41 60 58 82 97 57 75 1 98 13 33 37 47 51 61 50 85 16 14 67 39 25</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_gpio.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 32</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 27</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 16 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 15 14 60 79 59 67 58 39 90 97 82 25 96</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76 85 75 98 47 67 91 33 61 14 97 79 5 63 57 1 13 93 37 51 50 16 39 25 2 74 53 30 22 43 66 44 31 41 15 60 59 58 90 82 96</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\user\system_stm32f4xx.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 42</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 56</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25 96</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 93 82 44 76 91 74 60 2 30 43 41 58 5 63 53 22 66 31 15 59 90 96 57 75 1 98 13 33 37 47 51 61 50 85 16 14 79 67 39 97 25</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_usart.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 46</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 34</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 82 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 25 96</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 63 76 53 96 31 5 22 59 66 15 90 79 91 2 74 93 30 43 44 41 60 58 82 57 75 1 98 13 33 37 47 51 61 50 85 16 14 67 39 97 25</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\startup\startup_stm32f4xx.s</name>
+            <outputs>
+                <tool>
+                    <name>AARM</name>
+                    <file> 83</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_rcc.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 64</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 26</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 79 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 59 67 58 39 90 97 82 25 96</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76 67 91 47 75 98 85 33 61 14 97 5 63 57 1 13 93 37 51 50 16 79 39 25 2 74 53 30 22 43 66 44 31 41 15 60 59 58 90 82 96</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\user\sys.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 73</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 68</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 80 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25 96</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 93 5 82 44 76 74 60 63 2 30 43 41 58 91 53 22 66 31 15 59 90 96 80 57 75 1 98 13 33 37 47 51 61 50 85 16 14 79 67 39 97 25</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\inc\STM32F4xx_StdPeriph_Driver\src\misc.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 88</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 18</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 96 76 5 63 98 74 53 13 33 75 93 30 2 1 91 57 37 22 47 43 51 66 61 44 50 31 85 41 16 15 14 60 79 59 67 58 39 90 97 82 25</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 47 67 76 75 98 85 91 33 61 14 97 5 63 57 1 13 93 37 51 50 16 79 39 25 96 2 74 53 30 22 43 66 44 31 41 15 60 59 58 90 82</file>
+                </tool>
+            </inputs>
+        </file>
+    </configuration>
+    <configuration>
+        <name>Release</name>
+        <outputs />
+        <forcedrebuild>
+            <name>[MULTI_TOOL]</name>
+            <tool>ILINK</tool>
+        </forcedrebuild>
+    </configuration>
+</project>
