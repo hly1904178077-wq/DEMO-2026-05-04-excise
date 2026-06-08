@@ -23,9 +23,9 @@
 
 if ($debugfile -eq "")
 {
-& "D:\IAR\common\bin\cspybat" -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\宋工版本\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.general.xcl" --backend -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\宋工版本\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.driver.xcl" 
+& "D:\IAR\common\bin\cspybat" -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.general.xcl" --backend -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.driver.xcl" 
 }
 else
 {
-& "D:\IAR\common\bin\cspybat" -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\宋工版本\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.general.xcl" --debug_file=$debugfile --backend -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\宋工版本\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.driver.xcl" 
+& "D:\IAR\common\bin\cspybat" -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.general.xcl" --debug_file=$debugfile --backend -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.driver.xcl" 
 }

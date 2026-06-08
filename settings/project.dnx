@@ -88,8 +88,8 @@
         <MemConfigValue>D:\IAR\arm\config\debugger\ST\STM32F407ZG.ddf</MemConfigValue>
     </PlDriver>
     <ArmDriver>
-        <EnforceMemoryConfiguration>1</EnforceMemoryConfiguration>
         <EnableCache>0</EnableCache>
+        <EnforceMemoryConfiguration>1</EnforceMemoryConfiguration>
     </ArmDriver>
     <Trace2>
         <Enabled>0</Enabled>

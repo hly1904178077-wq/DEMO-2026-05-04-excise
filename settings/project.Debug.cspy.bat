@@ -25,7 +25,7 @@ if not "%~1" == "" goto debugFile
 
 @echo on 
 
-"D:\IAR\common\bin\cspybat" -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\宋工版本\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.general.xcl" --backend -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\宋工版本\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.driver.xcl" 
+"D:\IAR\common\bin\cspybat" -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.general.xcl" --backend -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.driver.xcl" 
 
 @echo off 
 goto end 
@@ -34,7 +34,7 @@ goto end
 
 @echo on 
 
-"D:\IAR\common\bin\cspybat" -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\宋工版本\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.general.xcl" "--debug_file=%~1" --backend -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\宋工版本\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.driver.xcl" 
+"D:\IAR\common\bin\cspybat" -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.general.xcl" "--debug_file=%~1" --backend -f "D:\WPS Office\OneDrive - mail.dhu.edu.cn\桌面\DEMO-1207-excise\DEMO-1207-NEW\DEMO-1207\settings\project.Debug.driver.xcl" 
 
 @echo off 
 :end
